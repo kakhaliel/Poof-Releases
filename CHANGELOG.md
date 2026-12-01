@@ -1,5 +1,9 @@
 # What's new in Poof
 
+## v0.2.0 — 2026-12-01
+
+- New: Duplicates — finds identical copies of the same file (it compares the contents, not the names) and frees the space they take. The oldest copy of each file is always kept, even if you select them all.
+
 ## v0.1.0 — 2026-12-01
 
 First release.
