@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Clutter, gone in a poof.</b><br>
-  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates and a map of your disk.
+  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos and a map of your disk.
 </p>
 
 <p align="center">
@@ -44,6 +44,11 @@ Lists the files over 50 MB in your home folder, grouped by kind (videos, disk im
 Finds identical copies of the same file in different places by comparing their contents, not their names. The oldest copy of each file is kept, and Poof never removes every copy.
 
 <p align="center"><img src="docs/duplicates-results.png" alt="Duplicates"></p>
+
+### Similar Images
+Finds photos in your folders that look almost the same — burst shots, edits, resized copies — and shows them side by side. The biggest one of each set is kept, and nothing is selected for you. Your Photos library is not touched.
+
+<p align="center"><img src="docs/similar-results.png" alt="Similar Images"></p>
 
 ### Space Lens
 A map of your disk, folder by folder. Click a folder to look inside, right-click to reveal it in Finder or move it to the Trash.

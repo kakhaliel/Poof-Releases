@@ -1,5 +1,10 @@
 # What's new in Poof
 
+## v0.3.0 — 2026-12-01
+
+- New: Similar Images — finds photos that look almost the same (burst shots, edits, resized copies) in your folders, shows them side by side with real thumbnails, and keeps the biggest one. Nothing is selected for you. Your Photos library is not touched.
+- Improved: image files in results now show a thumbnail, with a button to open them.
+
 ## v0.2.1 — 2026-12-01
 
 - Fixed: Poof could keep saying it was up to date after a new version came out. Update checks now always ask GitHub directly. If you're on 0.1.0 or 0.2.0 and Poof says it's up to date, download this version once by hand; later versions will arrive on their own.
