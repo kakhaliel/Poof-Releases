@@ -1,5 +1,10 @@
 # What's new in Poof
 
+## v0.9.1 — 2026-12-01
+
+- Fixed: App Updates refused some properly signed apps (Google Chrome) as "signature isn't valid". Poof now checks updates the way macOS does (Gatekeeper), still only installing a version from the same developer.
+- Improved: the progress screen says what is happening — CHECKING and UPDATING for app updates, RUNNING for maintenance, UNINSTALLING, CLEARING — instead of CLEANING everywhere.
+
 ## v0.9.0 — 2026-12-01
 
 - New: a launch animation — the broom sweeps the dust away in a poof and POOF is typed. A click skips it, it doesn't play when Poof opens at login, and you can turn it off in Settings → Appearance → Animation at launch.
