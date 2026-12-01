@@ -1,5 +1,9 @@
 # What's new in Poof
 
+## v0.2.1 — 2026-12-01
+
+- Fixed: Poof could keep saying it was up to date after a new version came out. Update checks now always ask GitHub directly. If you're on 0.1.0 or 0.2.0 and Poof says it's up to date, download this version once by hand; later versions will arrive on their own.
+
 ## v0.2.0 — 2026-12-01
 
 - New: Duplicates — finds identical copies of the same file (it compares the contents, not the names) and frees the space they take. The oldest copy of each file is always kept, even if you select them all.
