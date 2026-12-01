@@ -1,5 +1,9 @@
 # What's new in Poof
 
+## v0.9.3 — 2026-12-01
+
+- Improved: the sidebar shows Poof's pixel wordmark — the broom and POOF, larger and centered — and the Overview greeting no longer repeats the broom.
+
 ## v0.9.2 — 2026-12-01
 
 - Fixed: Mac Health in the menu bar now updates right after you clean, and no longer counts what's in the Trash as junk (the Trash has its own row and Empty button).
