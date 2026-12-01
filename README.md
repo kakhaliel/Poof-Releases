@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Clutter, gone in a poof.</b><br>
-  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos, login items and a map of your disk.
+  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos, login items, maintenance and a map of your disk.
 </p>
 
 <p align="center">
@@ -55,6 +55,9 @@ Shows the apps that open when you log in and the background agents apps leave ru
 
 <p align="center"><img src="docs/login-items.png" alt="Login Items"></p>
 
+### Maintenance
+Quick fixes for common macOS hiccups, each with a line on when it helps: rebuild Launch Services, reset Quick Look, clear font caches, flush DNS, free up RAM, reindex Spotlight and delete local Time Machine snapshots. Tasks that need your password share one macOS prompt — Poof never sees the password. Snapshots macOS keeps for system updates are never touched.
+
 ### Space Lens
 A map of your disk, folder by folder. Click a folder to look inside, right-click to reveal it in Finder or move it to the Trash.
 
@@ -80,6 +83,7 @@ Pixel style or classic macOS style, and your own accent color, in Settings.
 |---|---|
 | Full Disk Access (recommended) | To see the Trash, Mail data and app folders macOS protects. Without it Poof still works, with fewer results. Turn it on in System Settings → Privacy & Security → Full Disk Access. |
 | Desktop, Documents, Downloads | To look for large files there. |
+| Administrator password (only for some Maintenance tasks) | Asked by macOS itself, once per run. Poof never sees it. |
 | Automation → System Events | To list and remove your Login Items. macOS asks the first time you scan them. |
 
 Poof works on your Mac only. The one thing it sends out is a check for new versions on GitHub (you can turn it off in Settings → General).

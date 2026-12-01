@@ -1,5 +1,9 @@
 # What's new in Poof
 
+## v0.5.0 — 2026-12-01
+
+- New: Maintenance — quick fixes for common macOS hiccups: rebuild Launch Services (“Open With” duplicates), reset Quick Look previews, clear font caches, flush DNS, free up RAM, reindex Spotlight and delete local Time Machine snapshots. Tasks that need your password share one macOS prompt; Poof never sees the password. Snapshots macOS keeps for system updates are never touched.
+
 ## v0.4.0 — 2026-12-01
 
 - New: Login Items — see the apps that open when you log in and the background agents apps leave running, and remove the ones you don't need. Removing a login item keeps the app; a background agent is stopped and its file goes to the Trash. Leftovers whose app is gone are flagged.
