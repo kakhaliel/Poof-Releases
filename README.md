@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Clutter, gone in a poof.</b><br>
-  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos, login items, maintenance and a map of your disk.
+  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos, browser privacy, login items, maintenance and a map of your disk.
 </p>
 
 <p align="center">
@@ -49,6 +49,9 @@ Finds identical copies of the same file in different places by comparing their c
 Finds photos in your folders that look almost the same — burst shots, edits, resized copies — and shows them side by side. The biggest one of each set is kept, and nothing is selected for you. Your Photos library is not touched.
 
 <p align="center"><img src="docs/similar-results.png" alt="Similar Images"></p>
+
+### Browser Privacy
+Clear what your browsers keep about what you do online — history and the downloads list, cookies and site data, cache, recently closed tabs and autofill entries — for Safari, Chrome, Edge, Brave, Arc and Vivaldi (each Chrome profile by name), plus macOS's Recent Items. Passwords, bookmarks and extensions are never touched, and Poof asks you to quit a browser first. Clearing cookies signs you out of websites.
 
 ### Login Items
 Shows the apps that open when you log in and the background agents apps leave running. Removing a login item keeps the app; a background agent is stopped and its file goes to the Trash. Leftovers whose app is gone are flagged.

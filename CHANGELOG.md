@@ -1,5 +1,9 @@
 # What's new in Poof
 
+## v0.7.0 — 2026-12-01
+
+- New: Browser Privacy — clear what Safari, Chrome, Edge, Brave, Arc and Vivaldi keep about what you do online: history and the downloads list, cookies and site data, cache, recently closed tabs and Chrome's autofill entries, plus macOS's Recent Items. Each Chrome profile shows up by name. Passwords, bookmarks and extensions are never touched, nothing is selected for you, and Poof asks you to quit a browser before clearing it.
+
 ## v0.6.0 — 2026-12-01
 
 - New: Poof in the menu bar — your Mac at a glance: which Mac it is, a Mac Health rating (Excellent, Good, Fair or Needs care) with how much junk there is to clean, live disk, memory and CPU bars, the Trash, and an internet speed test. Quick Clean, Free RAM and Open Poof are one click away.
