@@ -1,5 +1,10 @@
 # What's new in Poof
 
+## v0.4.0 — 2026-12-01
+
+- New: Login Items — see the apps that open when you log in and the background agents apps leave running, and remove the ones you don't need. Removing a login item keeps the app; a background agent is stopped and its file goes to the Trash. Leftovers whose app is gone are flagged.
+- Improved: sections without file sizes show how many items you're removing instead.
+
 ## v0.3.0 — 2026-12-01
 
 - New: Similar Images — finds photos that look almost the same (burst shots, edits, resized copies) in your folders, shows them side by side with real thumbnails, and keeps the biggest one. Nothing is selected for you. Your Photos library is not touched.
