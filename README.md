@@ -80,7 +80,9 @@ Your Mac at a glance: which Mac it is, a Mac Health rating with how much junk th
 - Every removed file is written to a log (`~/Library/Logs/Poof/activity.log`).
 
 ### Your look
-Pixel style or classic macOS style, and your own accent color, in Settings.
+Pixel style or classic macOS style, and your own accent color, in Settings. Poof opens with a little broom-sweep animation, and every section ends with its own pixel animation (both follow macOS's Reduce Motion setting).
+
+<p align="center"><img src="docs/launch-animation.png" alt="The launch animation, frame by frame"></p>
 
 ## Install
 

@@ -1,5 +1,11 @@
 # What's new in Poof
 
+## v0.9.0 — 2026-12-01
+
+- New: a launch animation — the broom sweeps the dust away in a poof and POOF is typed. A click skips it, it doesn't play when Poof opens at login, and you can turn it off in Settings → Appearance → Animation at launch.
+- New: every section ends with its own little pixel animation — files drop into the bin, an app breaks into pixels, the eye closes, the gear turns… — before the result shows.
+- Improved: confirmations say "1 task" / "3 apps" instead of "1 items".
+
 ## v0.8.0 — 2026-12-01
 
 - New: App Updates — finds newer versions of your apps from the App Store, the developer's own update feed (Sparkle), Homebrew's public app list and Khalid Khalil's apps, and updates them in one place. Poof only installs a version signed by the same developer, puts the old version in the Trash, and reopens apps that were open. App Store updates open in the App Store; apps from Setapp and Adobe are left to their own updaters.
