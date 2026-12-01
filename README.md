@@ -1,0 +1,89 @@
+<p align="center">
+  <img src="docs/icon.png" width="160" alt="Poof icon">
+</p>
+
+<h1 align="center">Poof</h1>
+
+<p align="center">
+  <b>Clutter, gone in a poof.</b><br>
+  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files and a map of your disk.
+</p>
+
+<p align="center">
+  <a href="https://github.com/kakhaliel/Poof-Releases/releases/latest/download/Poof.dmg"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS-22D3EE?style=for-the-badge&logo=apple&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-22D3EE?style=flat-square">
+  <img alt="Apple Silicon and Intel" src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-22D3EE?style=flat-square">
+  <img alt="Latest release" src="https://img.shields.io/github/v/release/kakhaliel/Poof-Releases?style=flat-square&color=22D3EE">
+</p>
+
+<p align="center">
+  <img src="docs/hero.png" alt="Poof in use">
+</p>
+
+## Download
+
+Get **[Poof.dmg](https://github.com/kakhaliel/Poof-Releases/releases/latest/download/Poof.dmg)** (latest version) or pick a version on the [Releases](https://github.com/kakhaliel/Poof-Releases/releases) page.
+
+## Features
+
+### Cleanup
+Finds app caches, logs, Xcode build junk, caches from AI tools and downloaded local AI models, and what's waiting in the Trash. You see every item and its size before anything is removed.
+
+<p align="center"><img src="docs/04-cleanup-results.png" alt="Cleanup results"></p>
+
+### Uninstaller
+Removes an app together with the files it leaves behind in your Library: caches, preferences, support files and containers. Running apps are marked, and nothing is selected for you.
+
+### Large & Old Files
+Lists the files over 50 MB in your home folder, grouped by kind (videos, disk images, archives…), with when each one was last opened.
+
+### Space Lens
+A map of your disk, folder by folder. Click a folder to look inside, right-click to reveal it in Finder or move it to the Trash.
+
+<p align="center"><img src="docs/07-spacelens.png" alt="Space Lens"></p>
+
+### Safe by design
+- Everything goes to the **Trash**, so you can put it back. Only items that are already in the Trash are deleted for good, and Poof asks first.
+- Poof never touches anything outside your home folder and Applications.
+- Every removed file is written to a log (`~/Library/Logs/Poof/activity.log`).
+
+### Your look
+Pixel style or classic macOS style, and your own accent color, in Settings.
+
+## Install
+
+1. Open `Poof.dmg` and drag **Poof** into **Applications**.
+2. Open Poof. The first time, macOS says it can't check the app: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. (Poof is signed ad-hoc, without an Apple Developer ID.)
+3. Poof lives in the Dock. Settings: **Poof → Settings…** (⌘,).
+
+## Permissions
+
+| Permission | Why |
+|---|---|
+| Full Disk Access (recommended) | To see the Trash, Mail data and app folders macOS protects. Without it Poof still works, with fewer results. Turn it on in System Settings → Privacy & Security → Full Disk Access. |
+| Desktop, Documents, Downloads | To look for large files there. |
+
+Poof works on your Mac only. The one thing it sends out is a check for new versions on GitHub (you can turn it off in Settings → General).
+
+## Updates
+
+Poof checks for new versions by itself and installs them in one click (Settings → General → Check for updates automatically, or **Poof → Check for Updates…**).
+
+## Requirements
+
+macOS 14 or newer, Apple Silicon or Intel.
+
+## What's new
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+This repository holds releases only; the source code is private.
+
+<p align="center">
+  Developed by <a href="https://khalidkhalil.dev">Khalid Khalil</a> · info@khalidkhalil.dev · © 2026 Khalid Khalil
+</p>
