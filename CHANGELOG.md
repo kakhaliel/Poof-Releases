@@ -1,5 +1,10 @@
 # What's new in Poof
 
+## v0.9.2 — 2026-12-01
+
+- Fixed: Mac Health in the menu bar now updates right after you clean, and no longer counts what's in the Trash as junk (the Trash has its own row and Empty button).
+- Improved: a bigger Poof logo, centered at the top of the sidebar.
+
 ## v0.9.1 — 2026-12-01
 
 - Fixed: App Updates refused some properly signed apps (Google Chrome) as "signature isn't valid". Poof now checks updates the way macOS does (Gatekeeper), still only installing a version from the same developer.
