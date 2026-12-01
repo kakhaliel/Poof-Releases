@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Clutter, gone in a poof.</b><br>
-  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos, browser privacy, login items, maintenance and a map of your disk.
+  A small, safe Mac cleaner: junk files, leftover app files, forgotten big files, duplicates, similar photos, browser privacy, login items, maintenance, app updates and a map of your disk.
 </p>
 
 <p align="center">
@@ -61,6 +61,9 @@ Shows the apps that open when you log in and the background agents apps leave ru
 ### Maintenance
 Quick fixes for common macOS hiccups, each with a line on when it helps: rebuild Launch Services, reset Quick Look, clear font caches, flush DNS, free up RAM, reindex Spotlight and delete local Time Machine snapshots. Tasks that need your password share one macOS prompt — Poof never sees the password. Snapshots macOS keeps for system updates are never touched.
 
+### App Updates
+Newer versions of your apps in one place — from the App Store, each developer's update feed, Homebrew's public app list and Khalid Khalil's apps. Poof only installs a version signed by the same developer, moves the old one to the Trash and reopens apps that were open. App Store updates open in the App Store; Setapp and Adobe apps are left to their own updaters.
+
 ### Space Lens
 A map of your disk, folder by folder. Click a folder to look inside, right-click to reveal it in Finder or move it to the Trash.
 
@@ -94,7 +97,7 @@ Pixel style or classic macOS style, and your own accent color, in Settings.
 | Administrator password (only for some Maintenance tasks) | Asked by macOS itself, once per run. Poof never sees it. |
 | Automation → System Events | To list and remove your Login Items. macOS asks the first time you scan them. |
 
-Poof works on your Mac only. It goes online for two things: checking for new versions on GitHub (you can turn it off in Settings → General), and the internet speed test when you run it.
+Poof works on your Mac only. It goes online for: checking for its own new versions on GitHub (you can turn it off in Settings → General), App Updates when you scan (it sends app names to the App Store, Homebrew and the developers' update feeds — nothing personal), and the internet speed test when you run it.
 
 ## Updates
 

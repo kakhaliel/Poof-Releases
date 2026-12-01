@@ -1,5 +1,11 @@
 # What's new in Poof
 
+## v0.8.0 — 2026-12-01
+
+- New: App Updates — finds newer versions of your apps from the App Store, the developer's own update feed (Sparkle), Homebrew's public app list and Khalid Khalil's apps, and updates them in one place. Poof only installs a version signed by the same developer, puts the old version in the Trash, and reopens apps that were open. App Store updates open in the App Store; apps from Setapp and Adobe are left to their own updaters.
+- Improved: every section fits on the Overview without resizing the window.
+- Improved: the Full Disk Access reminder only shows where it matters.
+
 ## v0.7.0 — 2026-12-01
 
 - New: Browser Privacy — clear what Safari, Chrome, Edge, Brave, Arc and Vivaldi keep about what you do online: history and the downloads list, cookies and site data, cache, recently closed tabs and Chrome's autofill entries, plus macOS's Recent Items. Each Chrome profile shows up by name. Passwords, bookmarks and extensions are never touched, nothing is selected for you, and Poof asks you to quit a browser before clearing it.
