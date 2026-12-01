@@ -1,5 +1,10 @@
 # What's new in Poof
 
+## v0.6.0 — 2026-12-01
+
+- New: Poof in the menu bar — your Mac at a glance: which Mac it is, a Mac Health rating (Excellent, Good, Fair or Needs care) with how much junk there is to clean, live disk, memory and CPU bars, the Trash, and an internet speed test. Quick Clean, Free RAM and Open Poof are one click away.
+- New: closing Poof's window keeps it running in the menu bar (and out of the Dock). Turn the icon off, or show free space next to it, in Settings → General.
+
 ## v0.5.0 — 2026-12-01
 
 - New: Maintenance — quick fixes for common macOS hiccups: rebuild Launch Services (“Open With” duplicates), reset Quick Look previews, clear font caches, flush DNS, free up RAM, reindex Spotlight and delete local Time Machine snapshots. Tasks that need your password share one macOS prompt; Poof never sees the password. Snapshots macOS keeps for system updates are never touched.

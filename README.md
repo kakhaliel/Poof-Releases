@@ -63,6 +63,11 @@ A map of your disk, folder by folder. Click a folder to look inside, right-click
 
 <p align="center"><img src="docs/07-spacelens.png" alt="Space Lens"></p>
 
+### In the menu bar
+Your Mac at a glance: which Mac it is, a Mac Health rating with how much junk there is to clean, live disk, memory and CPU, the Trash, and an internet speed test (macOS's own test, on Apple's servers). Quick Clean, Free RAM and Open Poof are one click away. Closing Poof's window keeps it running there.
+
+<p align="center"><img src="docs/menu-bar.png" alt="Poof in the menu bar" width="340"></p>
+
 ### Safe by design
 - Everything goes to the **Trash**, so you can put it back. Only items that are already in the Trash are deleted for good, and Poof asks first.
 - Poof never touches anything outside your home folder and Applications.
@@ -75,7 +80,7 @@ Pixel style or classic macOS style, and your own accent color, in Settings.
 
 1. Open `Poof.dmg` and drag **Poof** into **Applications**.
 2. Open Poof. The first time, macOS says it can't check the app: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. (Poof is signed ad-hoc, without an Apple Developer ID.)
-3. Poof lives in the Dock. Settings: **Poof → Settings…** (⌘,).
+3. Poof lives in the Dock and in the menu bar (the broom). Settings: **Poof → Settings…** (⌘,).
 
 ## Permissions
 
@@ -86,7 +91,7 @@ Pixel style or classic macOS style, and your own accent color, in Settings.
 | Administrator password (only for some Maintenance tasks) | Asked by macOS itself, once per run. Poof never sees it. |
 | Automation → System Events | To list and remove your Login Items. macOS asks the first time you scan them. |
 
-Poof works on your Mac only. The one thing it sends out is a check for new versions on GitHub (you can turn it off in Settings → General).
+Poof works on your Mac only. It goes online for two things: checking for new versions on GitHub (you can turn it off in Settings → General), and the internet speed test when you run it.
 
 ## Updates
 
