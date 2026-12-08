@@ -1,5 +1,9 @@
 # What's new in Poof
 
+## v0.9.5 — 2026-12-08
+
+- Maintenance release: no changes you'll notice.
+
 ## v0.9.4 — 2026-12-08
 
 - Improved: every section in the sidebar has its own pixel icon, in a small tile, to match Poof's look. The Classic style keeps the standard macOS icons.
