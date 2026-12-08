@@ -1,5 +1,10 @@
 # What's new in Poof
 
+## v0.9.4 — 2026-12-08
+
+- Improved: every section in the sidebar has its own pixel icon, in a small tile, to match Poof's look. The Classic style keeps the standard macOS icons.
+- Fixed: a Classic style chosen in Settings now shows right away when Poof opens (before, Poof could open in the Pixel style until you changed something).
+
 ## v0.9.3 — 2026-12-01
 
 - Improved: the sidebar shows Poof's pixel wordmark — the broom and POOF, larger and centered — and the Overview greeting no longer repeats the broom.
